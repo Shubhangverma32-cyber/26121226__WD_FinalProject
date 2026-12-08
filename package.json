@@ -1,0 +1,12 @@
+{
+  "name": "great-sagar-restaurant",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "clean": "rm -rf dist",
+    "lint": "node --check js/data.js && node --check js/app.js && node --check scripts/dev.mjs && node --check scripts/build.mjs"
+  }
+}

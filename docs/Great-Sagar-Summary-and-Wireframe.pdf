@@ -1,0 +1,112 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [ 5 0 R ] /Count 1 >>
+endobj
+4 0 obj
+<< /Length 2626 >>
+stream
+BT
+/F2 15 Tf
+1 0 0 1 48 785 Tm
+(GREAT SAGAR RESTAURANT - WEBSITE SUMMARY & WIREFRAME) Tj
+/F2 12 Tf
+1 0 0 1 48 763 Tm
+(1. Business Brief) Tj
+/F1 10 Tf
+1 0 0 1 48 748 Tm
+(Great Sagar Restaurant is a renowned Mughlai, North Indian, Chinese & Biryani) Tj
+/F1 10 Tf
+1 0 0 1 48 735 Tm
+(restaurant at VIP Road, near Bhadkal Gate / Jubilee Park, Chhatrapati Sambhajinagar.) Tj
+/F1 10 Tf
+1 0 0 1 48 722 Tm
+(Contacts: +91 81499 50111 / +91 81499 50777. Hours: 11:30 AM - 11:30 PM daily.) Tj
+/F2 12 Tf
+1 0 0 1 48 704 Tm
+(2. Website Goals & Target Audience) Tj
+/F1 10 Tf
+1 0 0 1 48 689 Tm
+(- Showcase Signature Chicken Dum Biryani & dishes to increase dine-in & bulk demand.) Tj
+/F1 10 Tf
+1 0 0 1 48 676 Tm
+(- Convert visitors via live Order Inquiry Tray, WhatsApp Party Calculator & Swiggy/Zomato.) Tj
+/F1 10 Tf
+1 0 0 1 48 663 Tm
+(- Audience: Local families, corporate teams, wedding/birthday hosts & tourists.) Tj
+/F2 12 Tf
+1 0 0 1 48 645 Tm
+(3. Features, Design Palette & Tech Stack) Tj
+/F1 10 Tf
+1 0 0 1 48 630 Tm
+(- Palette: Deep Espresso #24120B, Warm Ivory #FBF7F0, Gold #D4AF37, Saffron #E07A1F.) Tj
+/F1 10 Tf
+1 0 0 1 48 617 Tm
+(- Fonts: Cormorant Garamond \(Royal Serif\) + Plus Jakarta Sans \(Clean UI\).) Tj
+/F1 10 Tf
+1 0 0 1 48 604 Tm
+(- Features: 6G-inspired Spatial Float Gallery, Menu & Live Tray, Bulk Calculator,) Tj
+/F1 10 Tf
+1 0 0 1 48 591 Tm
+(  Saturday Crowd Tip & Sunday Party Lock Assistant, Embedded Google Map, Menu PDF.) Tj
+/F1 10 Tf
+1 0 0 1 48 578 Tm
+(- Stack: React, TypeScript, Tailwind CSS, Motion, Vite + GitHub Pages Workflow.) Tj
+/F2 12 Tf
+1 0 0 1 48 560 Tm
+(4. Wireframe Structure) Tj
+/F1 10 Tf
+1 0 0 1 48 545 Tm
+([Top Banner] Weekend Rush Advisory \(Dismissible\)) Tj
+/F1 10 Tf
+1 0 0 1 48 532 Tm
+([Sticky Header] Great Sagar | Showcase - Menu - Party - Reservations - Visit | Book Ahead) Tj
+/F1 10 Tf
+1 0 0 1 48 519 Tm
+([Hero] VIP Road Headline + Menu/Party/PDF CTAs | Copper Handi Biryani + Live IST Clock) Tj
+/F1 10 Tf
+1 0 0 1 48 506 Tm
+([Section 1] Spatial Gallery \(Spatial Float / Grid Toggle + Dish Inspection Modal\)) Tj
+/F1 10 Tf
+1 0 0 1 48 493 Tm
+([Section 2] Interactive Categorized Menu + Veg Filter + Live Order Inquiry Drawer) Tj
+/F1 10 Tf
+1 0 0 1 48 480 Tm
+([Section 3] All-Occasion Bulk & Party Calculator \(10-250+ Guests / 2-50+ Kg\)) Tj
+/F1 10 Tf
+1 0 0 1 48 467 Tm
+([Section 4] Smart Weekend & Sunday Booking Assistant \(Sat Tip / Sun Party Disabled\)) Tj
+/F1 10 Tf
+1 0 0 1 48 454 Tm
+([Section 5] Heritage Story + Local Testimonials + Contact Desk + Google Map Pin) Tj
+/F1 10 Tf
+1 0 0 1 48 441 Tm
+([Footer + Mobile Quick Bar] Call +91 81499 50111 | WhatsApp | Download Menu PDF) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000213 00000 n 
+0000002890 00000 n 
+0000003026 00000 n 
+trailer
+<< /Size 7 /Root 6 0 R >>
+startxref
+3075
+%%EOF

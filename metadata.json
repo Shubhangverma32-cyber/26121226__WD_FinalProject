@@ -1,0 +1,6 @@
+{
+  "name": "Great Sagar Restaurant",
+  "description": "Slow-cooked Signature Chicken Biryani, Tandoor, Mughlai & Chinese dining on VIP Road, Chhatrapati Sambhajinagar. Reserve tables, build order inquiries, and plan bulk or party feasts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
